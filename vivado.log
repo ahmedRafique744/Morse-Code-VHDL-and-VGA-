@@ -1,0 +1,685 @@
+#-----------------------------------------------------------
+# Vivado v2021.2 (64-bit)
+# SW Build 3367213 on Tue Oct 19 02:48:09 MDT 2021
+# IP Build 3369179 on Thu Oct 21 08:25:16 MDT 2021
+# Start of session at: Tue Jun  2 16:58:04 2026
+# Process ID: 18988
+# Current directory: O:/ES31_S23/Final_Project/Final_Project
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent37740 O:\ES31_S23\Final_Project\Final_Project\Final Project.xpr
+# Log file: O:/ES31_S23/Final_Project/Final_Project/vivado.log
+# Journal file: O:/ES31_S23/Final_Project/Final_Project\vivado.jou
+# Running On: c011-10, OS: Windows, CPU Frequency: 2112 MHz, CPU Physical cores: 20, Host memory: 34031 MB
+#-----------------------------------------------------------
+start_gui
+open_project {O:/ES31_S23/Final_Project/Final_Project/Final Project.xpr}
+WARNING: [Board 49-26] cannot add Board Part digilentinc.com:arty-s7-25:part0:1.1 available at C:/Xilinx/Vivado/2021.2/data/boards/board_files/arty-s7-25/E.0/board.xml as part xc7s25csga324-1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part digilentinc.com:arty-s7-50:part0:1.1 available at C:/Xilinx/Vivado/2021.2/data/boards/board_files/arty-s7-50/B.0/board.xml as part xc7s50csga324-1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part digilentinc.com:cmod-s7-25:part0:1.0 available at C:/Xilinx/Vivado/2021.2/data/boards/board_files/cmod-s7-25/B.0/board.xml as part xc7s25csga225-1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part digilentinc.com:genesys2:part0:1.1 available at C:/Xilinx/Vivado/2021.2/data/boards/board_files/genesys2/H/board.xml as part xc7k325tffg900-2 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part digilentinc.com:gzu_3eg:part0:1.0 available at C:/Xilinx/Vivado/2021.2/data/boards/board_files/genesys-zu-3eg/B.0/board.xml as part xczu3eg-sfvc784-1-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part digilentinc.com:gzu_3eg:part0:1.1 available at C:/Xilinx/Vivado/2021.2/data/boards/board_files/genesys-zu-3eg/D.0/board.xml as part xczu3eg-sfvc784-1-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part digilentinc.com:gzu_5ev:part0:1.1 available at C:/Xilinx/Vivado/2021.2/data/boards/board_files/genesys-zu-5ev/C.0/board.xml as part xczu5ev-sfvc784-1-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part digilentinc.com:sword:part0:1.0 available at C:/Xilinx/Vivado/2021.2/data/boards/board_files/sword/C.0/board.xml as part xc7k325tffg900-2 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:k26c:part0:1.2 available at C:/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/k26c/1.2/board.xml as part xck26-sfvc784-2lv-c specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:k26c:part0:1.3 available at C:/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/k26c/1.3/board.xml as part xck26-sfvc784-2lv-c specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:k26i:part0:1.2 available at C:/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/k26i/1.2/board.xml as part xck26-sfvc784-2lvi-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:k26i:part0:1.3 available at C:/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/k26i/1.3/board.xml as part xck26-sfvc784-2lvi-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:kc705:part0:1.6 available at C:/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/kc705/1.6/board.xml as part xc7k325tffg900-2 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:kcu105:part0:1.6 available at C:/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/kcu105/1.6/board.xml as part xcku040-ffva1156-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:kcu105:part0:1.7 available at C:/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/kcu105/1.7/board.xml as part xcku040-ffva1156-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:kcu116:part0:1.4 available at C:/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/kcu116/1.4/board.xml as part xcku5p-ffvb676-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:kcu116:part0:1.5 available at C:/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/kcu116/1.5/board.xml as part xcku5p-ffvb676-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:kcu1500:part0:1.2 available at C:/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/kcu1500/1.2/board.xml as part xcku115-flvb2104-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:kv260_som:part0:1.2 available at C:/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/kv260_som/1.2/board.xml as part xck26-sfvc784-2lv-c specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:sp701:part0:1.0 available at C:/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/sp701/1.0/board.xml as part xc7s100fgga676-2 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:sp701:part0:1.1 available at C:/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/sp701/1.1/board.xml as part xc7s100fgga676-2 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vc707:part0:1.4 available at C:/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vc707/1.4/board.xml as part xc7vx485tffg1761-2 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vc709:part0:1.8 available at C:/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vc709/1.8/board.xml as part xc7vx690tffg1761-2 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190:part0:2.2 available at C:/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vck190/production/2.2/board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vck190_es:part0:1.3 available at C:/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vck190/es/1.3/board.xml as part xcvc1902-vsva2197-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu108:part0:1.6 available at C:/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vcu108/1.6/board.xml as part xcvu095-ffva2104-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu108:part0:1.7 available at C:/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vcu108/1.7/board.xml as part xcvu095-ffva2104-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu110:part0:1.4 available at C:/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vcu110/1.4/board.xml as part xcvu190-flgc2104-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu118:part0:2.0 available at C:/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vcu118/2.0/board.xml as part xcvu9p-flga2104-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu118:part0:2.3 available at C:/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vcu118/2.3/board.xml as part xcvu9p-flga2104-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu118:part0:2.4 available at C:/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vcu118/2.4/board.xml as part xcvu9p-flga2104-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu128:part0:1.0 available at C:/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vcu128/production/1.0/board.xml as part xcvu37p-fsvh2892-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu129:part0:1.0 available at C:/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vcu129/production/1.0/board.xml as part xcvu29p-fsga2577-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vcu1525:part0:1.3 available at C:/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vcu1525/1.3/board.xml as part xcvu9p-fsgd2104-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vermeo_t1_mpsoc:part0:1.0 available at C:/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vermeo_t1_mpsoc/1.0/board.xml as part xczu19eg-ffvd1760-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vermeo_t1_rfsoc:part0:1.0 available at C:/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vermeo_t1_rfsoc/1.0/board.xml as part xczu21dr-ffvd1156-2l-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180:part0:2.2 available at C:/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vmk180/production/2.2/board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vmk180_es:part0:1.3 available at C:/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vmk180/es/1.3/board.xml as part xcvm1802-vsva2197-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vpk120_es:part0:1.2 available at C:/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/vpk120/es/1.2/board.xml as part xcvp1202-vsva2785-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu102:part0:3.3 available at C:/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu102/3.3/board.xml as part xczu9eg-ffvb1156-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu102:part0:3.4 available at C:/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu102/3.4/board.xml as part xczu9eg-ffvb1156-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu104:part0:1.1 available at C:/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu104/1.1/board.xml as part xczu7ev-ffvc1156-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu106:part0:2.4 available at C:/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu106/2.4/board.xml as part xczu7ev-ffvc1156-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu106:part0:2.5 available at C:/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu106/2.5/board.xml as part xczu7ev-ffvc1156-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu106:part0:2.6 available at C:/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu106/2.6/board.xml as part xczu7ev-ffvc1156-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu111:part0:1.2 available at C:/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu111/1.2/board.xml as part xczu28dr-ffvg1517-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu111:part0:1.3 available at C:/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu111/1.3/board.xml as part xczu28dr-ffvg1517-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu111:part0:1.4 available at C:/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu111/1.4/board.xml as part xczu28dr-ffvg1517-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu1275:part0:1.0 available at C:/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu1275/1.0/board.xml as part xczu29dr-ffvf1760-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu1285:part0:1.0 available at C:/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu1285/1.0/board.xml as part xczu39dr-ffvf1760-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu208:part0:2.0 available at C:/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu208/production/2.0/board.xml as part xczu48dr-fsvg1517-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu208_es:part0:1.0 available at C:/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu208/es/1.0/board.xml as part xczu48dr-fsvg1517-2-e-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu208_es:part0:1.1 available at C:/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu208/es/1.1/board.xml as part xczu48dr-fsvg1517-2-e-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu208_es:part0:1.2 available at C:/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu208/es/1.2/board.xml as part xczu48dr-fsvg1517-2-e-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu208ld:part0:2.0 available at C:/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu208ld/production/2.0/board.xml as part xczu58dr-fsvg1517-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu208ld_es:part0:1.0 available at C:/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu208ld/es/1.0/board.xml as part xczu58dr-fsvg1517-2-i-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216:part0:2.0 available at C:/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu216/production/2.0/board.xml as part xczu49dr-ffvf1760-2-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216_es:part0:1.0 available at C:/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu216/es/1.0/board.xml as part xczu49dr-ffvf1760-2-e-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216_es:part0:1.1 available at C:/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu216/es/1.1/board.xml as part xczu49dr-ffvf1760-2-e-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216_es:part0:1.2 available at C:/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu216/es/1.2/board.xml as part xczu49dr-ffvf1760-2-e-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216ld:part0:2.0 available at C:/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu216ld/production/2.0/board.xml as part xczu59dr-ffvf1760-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216ld_es:part0:1.0 available at C:/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu216ld/es/1.0/board.xml as part xczu59dr-ffvf1760-2-i-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu670:part0:1.0 available at C:/Xilinx/Vivado/2021.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu670/1.0/board.xml as part xczu67dr-fsve1156-2-i specified in board_part file is either invalid or not available
+INFO: [Project 1-313] Project file moved from 'O:/ES31_S23/Final_Project/Final Project' since last save.
+INFO: [filemgmt 56-2] Default IP Output Path : Could not find the directory 'O:/ES31_S23/Final_Project/Final_Project/Final Project.gen/sources_1', nor could it be found using path 'O:/ES31_S23/Final_Project/Final Project/Final Project.gen/sources_1'.
+Scanning sources...
+Finished scanning sources
+WARNING: [Project 1-509] GeneratedRun file for 'synth_1' not found
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2021.2/data/ip'.
+open_project: Time (s): cpu = 00:00:12 ; elapsed = 00:00:06 . Memory (MB): peak = 1588.312 ; gain = 0.000
+update_compile_order -fileset sources_1
+launch_runs synth_1 -jobs 14
+[Tue Jun  2 16:58:34 2026] Launched synth_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/synth_1/runme.log
+reset_run synth_1
+launch_runs synth_1 -jobs 14
+[Tue Jun  2 17:02:58 2026] Launched synth_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/synth_1/runme.log
+export_ip_user_files -of_objects  [get_files {{O:/ES31_S23/Final_Project/Final_Project/Final Project.srcs/utils_1/imports/synth_1/morse_top.dcp}}] -no_script -reset -force -quiet
+remove_files  -fileset utils_1 {{O:/ES31_S23/Final_Project/Final_Project/Final Project.srcs/utils_1/imports/synth_1/morse_top.dcp}}
+reset_run synth_1
+launch_runs synth_1 -jobs 14
+WARNING: [Vivado 12-7122] Auto Incremental Compile:: No reference checkpoint was found in run synth_1. Auto-incremental flow will not be run, the standard flow will be run instead.
+[Tue Jun  2 17:03:48 2026] Launched synth_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/synth_1/runme.log
+launch_runs impl_1 -jobs 14
+[Tue Jun  2 17:04:25 2026] Launched impl_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/runme.log
+launch_runs impl_1 -to_step write_bitstream -jobs 14
+[Tue Jun  2 17:05:12 2026] Launched impl_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/runme.log
+open_hw_manager
+connect_hw_server -allow_non_jtag
+INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121
+INFO: [Labtools 27-3415] Connecting to cs_server url TCP:localhost:3042
+INFO: [Labtools 27-3414] Connected to existing cs_server.
+open_hw_target
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Digilent/210183ACAD2BA
+set_property PROGRAM.FILE {O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/morse_top.bit} [get_hw_devices xc7a35t_0]
+current_hw_device [get_hw_devices xc7a35t_0]
+refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/morse_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+reset_run synth_1
+INFO: [Project 1-1160] Copying file O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/synth_1/morse_top.dcp to O:/ES31_S23/Final_Project/Final_Project/Final Project.srcs/utils_1/imports/synth_1 and adding it to utils fileset
+launch_runs impl_1 -to_step write_bitstream -jobs 14
+[Tue Jun  2 17:09:04 2026] Launched synth_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/synth_1/runme.log
+[Tue Jun  2 17:09:04 2026] Launched impl_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/runme.log
+close_hw_manager
+export_ip_user_files -of_objects  [get_files {{O:/ES31_S23/Final_Project/Final_Project/Final Project.srcs/utils_1/imports/synth_1/morse_top.dcp}}] -no_script -reset -force -quiet
+remove_files  -fileset utils_1 {{O:/ES31_S23/Final_Project/Final_Project/Final Project.srcs/utils_1/imports/synth_1/morse_top.dcp}}
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 14
+[Tue Jun  2 17:10:46 2026] Launched synth_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/synth_1/runme.log
+[Tue Jun  2 17:10:46 2026] Launched impl_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/runme.log
+open_hw_manager
+connect_hw_server -allow_non_jtag
+INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121
+INFO: [Labtools 27-3415] Connecting to cs_server url TCP:localhost:3042
+INFO: [Labtools 27-3414] Connected to existing cs_server.
+open_hw_target
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Digilent/210183ACAD2BA
+set_property PROGRAM.FILE {O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/morse_top.bit} [get_hw_devices xc7a35t_0]
+current_hw_device [get_hw_devices xc7a35t_0]
+refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/morse_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+reset_run synth_1
+INFO: [Project 1-1160] Copying file O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/synth_1/morse_top.dcp to O:/ES31_S23/Final_Project/Final_Project/Final Project.srcs/utils_1/imports/synth_1 and adding it to utils fileset
+launch_runs impl_1 -to_step write_bitstream -jobs 14
+[Tue Jun  2 17:18:12 2026] Launched synth_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/synth_1/runme.log
+[Tue Jun  2 17:18:12 2026] Launched impl_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/runme.log
+close_hw_manager
+export_ip_user_files -of_objects  [get_files {{O:/ES31_S23/Final_Project/Final_Project/Final Project.srcs/utils_1/imports/synth_1/morse_top.dcp}}] -no_script -reset -force -quiet
+remove_files  -fileset utils_1 {{O:/ES31_S23/Final_Project/Final_Project/Final Project.srcs/utils_1/imports/synth_1/morse_top.dcp}}
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 14
+[Tue Jun  2 17:18:41 2026] Launched synth_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/synth_1/runme.log
+[Tue Jun  2 17:18:41 2026] Launched impl_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/runme.log
+open_hw_manager
+connect_hw_server -allow_non_jtag
+INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121
+INFO: [Labtools 27-3415] Connecting to cs_server url TCP:localhost:3042
+INFO: [Labtools 27-3414] Connected to existing cs_server.
+open_hw_target
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Digilent/210183ACAD2BA
+set_property PROGRAM.FILE {O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/morse_top.bit} [get_hw_devices xc7a35t_0]
+current_hw_device [get_hw_devices xc7a35t_0]
+refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/morse_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/morse_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+reset_run synth_1
+INFO: [Project 1-1160] Copying file O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/synth_1/morse_top.dcp to O:/ES31_S23/Final_Project/Final_Project/Final Project.srcs/utils_1/imports/synth_1 and adding it to utils fileset
+launch_runs impl_1 -to_step write_bitstream -jobs 14
+[Tue Jun  2 17:27:23 2026] Launched synth_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/synth_1/runme.log
+[Tue Jun  2 17:27:23 2026] Launched impl_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/runme.log
+close_hw_manager
+export_ip_user_files -of_objects  [get_files {{O:/ES31_S23/Final_Project/Final_Project/Final Project.srcs/utils_1/imports/synth_1/morse_top.dcp}}] -no_script -reset -force -quiet
+remove_files  -fileset utils_1 {{O:/ES31_S23/Final_Project/Final_Project/Final Project.srcs/utils_1/imports/synth_1/morse_top.dcp}}
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 14
+[Tue Jun  2 17:27:47 2026] Launched synth_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/synth_1/runme.log
+[Tue Jun  2 17:27:47 2026] Launched impl_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/runme.log
+reset_run synth_1
+INFO: [Project 1-1160] Copying file O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/synth_1/morse_top.dcp to O:/ES31_S23/Final_Project/Final_Project/Final Project.srcs/utils_1/imports/synth_1 and adding it to utils fileset
+launch_runs impl_1 -to_step write_bitstream -jobs 14
+[Tue Jun  2 17:31:23 2026] Launched synth_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/synth_1/runme.log
+[Tue Jun  2 17:31:23 2026] Launched impl_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/runme.log
+export_ip_user_files -of_objects  [get_files {{O:/ES31_S23/Final_Project/Final_Project/Final Project.srcs/utils_1/imports/synth_1/morse_top.dcp}}] -no_script -reset -force -quiet
+remove_files  -fileset utils_1 {{O:/ES31_S23/Final_Project/Final_Project/Final Project.srcs/utils_1/imports/synth_1/morse_top.dcp}}
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 14
+[Tue Jun  2 17:31:49 2026] Launched synth_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/synth_1/runme.log
+[Tue Jun  2 17:31:50 2026] Launched impl_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/runme.log
+open_hw_manager
+connect_hw_server -allow_non_jtag
+INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121
+INFO: [Labtools 27-3415] Connecting to cs_server url TCP:localhost:3042
+INFO: [Labtools 27-3414] Connected to existing cs_server.
+open_hw_target
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Digilent/210183ACAD2BA
+set_property PROGRAM.FILE {O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/morse_top.bit} [get_hw_devices xc7a35t_0]
+current_hw_device [get_hw_devices xc7a35t_0]
+refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/morse_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+close_hw_manager
+reset_run synth_1
+INFO: [Project 1-1160] Copying file O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/synth_1/morse_top.dcp to O:/ES31_S23/Final_Project/Final_Project/Final Project.srcs/utils_1/imports/synth_1 and adding it to utils fileset
+launch_runs impl_1 -to_step write_bitstream -jobs 14
+[Tue Jun  2 17:40:38 2026] Launched synth_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/synth_1/runme.log
+[Tue Jun  2 17:40:38 2026] Launched impl_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/runme.log
+export_ip_user_files -of_objects  [get_files {{O:/ES31_S23/Final_Project/Final_Project/Final Project.srcs/utils_1/imports/synth_1/morse_top.dcp}}] -no_script -reset -force -quiet
+remove_files  -fileset utils_1 {{O:/ES31_S23/Final_Project/Final_Project/Final Project.srcs/utils_1/imports/synth_1/morse_top.dcp}}
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 14
+[Tue Jun  2 17:41:00 2026] Launched synth_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/synth_1/runme.log
+[Tue Jun  2 17:41:00 2026] Launched impl_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/runme.log
+reset_run synth_1
+INFO: [Project 1-1160] Copying file O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/synth_1/morse_top.dcp to O:/ES31_S23/Final_Project/Final_Project/Final Project.srcs/utils_1/imports/synth_1 and adding it to utils fileset
+launch_runs impl_1 -to_step write_bitstream -jobs 14
+[Tue Jun  2 17:50:32 2026] Launched synth_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/synth_1/runme.log
+[Tue Jun  2 17:50:32 2026] Launched impl_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/runme.log
+export_ip_user_files -of_objects  [get_files {{O:/ES31_S23/Final_Project/Final_Project/Final Project.srcs/utils_1/imports/synth_1/morse_top.dcp}}] -no_script -reset -force -quiet
+remove_files  -fileset utils_1 {{O:/ES31_S23/Final_Project/Final_Project/Final Project.srcs/utils_1/imports/synth_1/morse_top.dcp}}
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 14
+[Tue Jun  2 17:50:49 2026] Launched synth_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/synth_1/runme.log
+[Tue Jun  2 17:50:49 2026] Launched impl_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/runme.log
+reset_run synth_1
+INFO: [Project 1-1160] Copying file O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/synth_1/morse_top.dcp to O:/ES31_S23/Final_Project/Final_Project/Final Project.srcs/utils_1/imports/synth_1 and adding it to utils fileset
+launch_runs impl_1 -to_step write_bitstream -jobs 14
+[Tue Jun  2 17:53:13 2026] Launched synth_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/synth_1/runme.log
+[Tue Jun  2 17:53:13 2026] Launched impl_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/runme.log
+import_files
+INFO: [filemgmt 20-334] All file(s) are already imported in fileset: 'constrs_1'
+INFO: [filemgmt 20-348] Importing the appropriate files for fileset: 'constrs_1'
+INFO: [filemgmt 20-348] Importing the appropriate files for fileset: 'sim_1'
+INFO: [filemgmt 20-348] Importing the appropriate files for fileset: 'sources_1'
+INFO: [filemgmt 20-334] All file(s) are already imported in fileset: 'utils_1'
+INFO: [filemgmt 20-348] Importing the appropriate files for fileset: 'utils_1'
+export_ip_user_files -of_objects  [get_files {{O:/ES31_S23/Final_Project/Final_Project/Final Project.srcs/utils_1/imports/synth_1/morse_top.dcp}}] -no_script -reset -force -quiet
+remove_files  -fileset utils_1 {{O:/ES31_S23/Final_Project/Final_Project/Final Project.srcs/utils_1/imports/synth_1/morse_top.dcp}}
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 14
+[Tue Jun  2 17:53:29 2026] Launched synth_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/synth_1/runme.log
+[Tue Jun  2 17:53:29 2026] Launched impl_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/runme.log
+open_hw_manager
+connect_hw_server -allow_non_jtag
+INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121
+INFO: [Labtools 27-3415] Connecting to cs_server url TCP:localhost:3042
+INFO: [Labtools 27-3414] Connected to existing cs_server.
+open_hw_target
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Digilent/210183ACAD2BA
+set_property PROGRAM.FILE {O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/morse_top.bit} [get_hw_devices xc7a35t_0]
+current_hw_device [get_hw_devices xc7a35t_0]
+refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/morse_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/morse_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+ERROR: [Labtoolstcl 44-513] HW Target shutdown. Closing target: localhost:3121/xilinx_tcf/Digilent/210183ACAD2BA
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Digilent/210183ACAD2BA
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+WARNING: [Labtoolstcl 44-129] No matching hw_ila_data was found.
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/morse_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+reset_run impl_1 -prev_step 
+launch_runs impl_1 -to_step write_bitstream -jobs 14
+[Tue Jun  2 18:01:06 2026] Launched impl_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/runme.log
+open_run impl_1
+INFO: [Device 21-403] Loading part xc7a35tcpg236-1
+INFO: [Common 17-41] Interrupt caught. Command should exit soon.
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3584.996 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 21 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2021.2
+INFO: [Common 17-344] 'open_run' was cancelled
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/morse_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/morse_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+reset_run impl_1 -prev_step 
+launch_runs impl_1 -to_step write_bitstream -jobs 14
+[Tue Jun  2 18:03:55 2026] Launched impl_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/runme.log
+open_run impl_1
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 3598.617 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 21 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2021.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Project 1-853] Binary constraint restore complete.
+Reading XDEF placement.
+Reading placer database...
+Reading XDEF routing.
+Read XDEF File: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.029 . Memory (MB): peak = 4279.195 ; gain = 0.000
+Restored from archive | CPU: 0.000000 secs | Memory: 0.000000 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.031 . Memory (MB): peak = 4279.195 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 4279.195 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 3 instances were transformed.
+  RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 1 instance 
+  RAM32X1D => RAM32X1D (RAMD32(x2)): 2 instances
+
+open_run: Time (s): cpu = 00:00:09 ; elapsed = 00:00:06 . Memory (MB): peak = 4329.492 ; gain = 739.430
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/morse_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+ERROR: [Labtoolstcl 44-513] HW Target shutdown. Closing target: localhost:3121/xilinx_tcf/Digilent/210183ACAD2BA
+disconnect_hw_server localhost:3121
+connect_hw_server -allow_non_jtag
+INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121
+INFO: [Labtools 27-3415] Connecting to cs_server url TCP:localhost:3042
+INFO: [Labtools 27-3414] Connected to existing cs_server.
+open_hw_target
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Digilent/210183AA5FB0A
+set_property PROGRAM.FILE {O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/morse_top.bit} [get_hw_devices xc7a35t_0]
+current_hw_device [get_hw_devices xc7a35t_0]
+refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1435] Device xc7a35t (JTAG device index = 0) is not programmed (DONE status = 0).
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/morse_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+ERROR: [Labtoolstcl 44-513] HW Target shutdown. Closing target: localhost:3121/xilinx_tcf/Digilent/210183AA5FB0A
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Digilent/210183AA5FB0A
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+WARNING: [Labtoolstcl 44-129] No matching hw_ila_data was found.
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/morse_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/morse_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+reset_run impl_1 -prev_step 
+launch_runs impl_1 -to_step write_bitstream -jobs 14
+[Tue Jun  2 18:17:06 2026] Launched impl_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/runme.log
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/morse_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+reset_run impl_1 -prev_step 
+launch_runs impl_1 -to_step write_bitstream -jobs 14
+WARNING: [Vivado 12-872] Run step 'Design Initialization' is out-of-date.
+[Tue Jun  2 18:21:42 2026] Launched impl_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/runme.log
+reset_run impl_1 -prev_step 
+reset_run synth_1
+INFO: [Project 1-1160] Copying file O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/synth_1/morse_top.dcp to O:/ES31_S23/Final_Project/Final_Project/Final Project.srcs/utils_1/imports/synth_1 and adding it to utils fileset
+launch_runs impl_1 -to_step write_bitstream -jobs 14
+[Tue Jun  2 18:22:16 2026] Launched synth_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/synth_1/runme.log
+[Tue Jun  2 18:22:16 2026] Launched impl_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/runme.log
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 14
+[Tue Jun  2 18:22:53 2026] Launched synth_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/synth_1/runme.log
+[Tue Jun  2 18:22:53 2026] Launched impl_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/runme.log
+export_ip_user_files -of_objects  [get_files {{O:/ES31_S23/Final_Project/Final_Project/Final Project.srcs/utils_1/imports/synth_1/morse_top.dcp}}] -no_script -reset -force -quiet
+remove_files  -fileset utils_1 {{O:/ES31_S23/Final_Project/Final_Project/Final Project.srcs/utils_1/imports/synth_1/morse_top.dcp}}
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 14
+[Tue Jun  2 20:19:33 2026] Launched synth_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/synth_1/runme.log
+[Tue Jun  2 20:19:33 2026] Launched impl_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/runme.log
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/morse_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+reset_run synth_1
+INFO: [Project 1-1160] Copying file O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/synth_1/morse_top.dcp to O:/ES31_S23/Final_Project/Final_Project/Final Project.srcs/utils_1/imports/synth_1 and adding it to utils fileset
+launch_runs impl_1 -to_step write_bitstream -jobs 14
+[Tue Jun  2 20:24:00 2026] Launched synth_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/synth_1/runme.log
+[Tue Jun  2 20:24:00 2026] Launched impl_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/runme.log
+export_ip_user_files -of_objects  [get_files {{O:/ES31_S23/Final_Project/Final_Project/Final Project.srcs/utils_1/imports/synth_1/morse_top.dcp}}] -no_script -reset -force -quiet
+remove_files  -fileset utils_1 {{O:/ES31_S23/Final_Project/Final_Project/Final Project.srcs/utils_1/imports/synth_1/morse_top.dcp}}
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 14
+[Tue Jun  2 20:25:12 2026] Launched synth_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/synth_1/runme.log
+[Tue Jun  2 20:25:12 2026] Launched impl_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/runme.log
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/morse_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+reset_run synth_1
+INFO: [Project 1-1160] Copying file O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/synth_1/morse_top.dcp to O:/ES31_S23/Final_Project/Final_Project/Final Project.srcs/utils_1/imports/synth_1 and adding it to utils fileset
+launch_runs impl_1 -to_step write_bitstream -jobs 14
+[Tue Jun  2 20:31:36 2026] Launched synth_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/synth_1/runme.log
+[Tue Jun  2 20:31:36 2026] Launched impl_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/runme.log
+export_ip_user_files -of_objects  [get_files {{O:/ES31_S23/Final_Project/Final_Project/Final Project.srcs/utils_1/imports/synth_1/morse_top.dcp}}] -no_script -reset -force -quiet
+remove_files  -fileset utils_1 {{O:/ES31_S23/Final_Project/Final_Project/Final Project.srcs/utils_1/imports/synth_1/morse_top.dcp}}
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 14
+[Tue Jun  2 20:32:02 2026] Launched synth_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/synth_1/runme.log
+[Tue Jun  2 20:32:02 2026] Launched impl_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/runme.log
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/morse_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+reset_run synth_1
+INFO: [Project 1-1160] Copying file O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/synth_1/morse_top.dcp to O:/ES31_S23/Final_Project/Final_Project/Final Project.srcs/utils_1/imports/synth_1 and adding it to utils fileset
+launch_runs impl_1 -to_step write_bitstream -jobs 14
+[Tue Jun  2 20:40:29 2026] Launched synth_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/synth_1/runme.log
+[Tue Jun  2 20:40:29 2026] Launched impl_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/runme.log
+export_ip_user_files -of_objects  [get_files {{O:/ES31_S23/Final_Project/Final_Project/Final Project.srcs/utils_1/imports/synth_1/morse_top.dcp}}] -no_script -reset -force -quiet
+remove_files  -fileset utils_1 {{O:/ES31_S23/Final_Project/Final_Project/Final Project.srcs/utils_1/imports/synth_1/morse_top.dcp}}
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 14
+[Tue Jun  2 20:43:16 2026] Launched synth_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/synth_1/runme.log
+[Tue Jun  2 20:43:16 2026] Launched impl_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/runme.log
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/morse_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+reset_run synth_1
+INFO: [Project 1-1160] Copying file O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/synth_1/morse_top.dcp to O:/ES31_S23/Final_Project/Final_Project/Final Project.srcs/utils_1/imports/synth_1 and adding it to utils fileset
+launch_runs impl_1 -to_step write_bitstream -jobs 14
+[Tue Jun  2 20:55:45 2026] Launched synth_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/synth_1/runme.log
+[Tue Jun  2 20:55:45 2026] Launched impl_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/runme.log
+export_ip_user_files -of_objects  [get_files {{O:/ES31_S23/Final_Project/Final_Project/Final Project.srcs/utils_1/imports/synth_1/morse_top.dcp}}] -no_script -reset -force -quiet
+remove_files  -fileset utils_1 {{O:/ES31_S23/Final_Project/Final_Project/Final Project.srcs/utils_1/imports/synth_1/morse_top.dcp}}
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 14
+[Tue Jun  2 20:56:17 2026] Launched synth_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/synth_1/runme.log
+[Tue Jun  2 20:56:17 2026] Launched impl_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/runme.log
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/morse_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+reset_run synth_1
+INFO: [Project 1-1160] Copying file O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/synth_1/morse_top.dcp to O:/ES31_S23/Final_Project/Final_Project/Final Project.srcs/utils_1/imports/synth_1 and adding it to utils fileset
+launch_runs impl_1 -to_step write_bitstream -jobs 14
+[Tue Jun  2 21:11:28 2026] Launched synth_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/synth_1/runme.log
+[Tue Jun  2 21:11:28 2026] Launched impl_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/runme.log
+export_ip_user_files -of_objects  [get_files {{O:/ES31_S23/Final_Project/Final_Project/Final Project.srcs/utils_1/imports/synth_1/morse_top.dcp}}] -no_script -reset -force -quiet
+remove_files  -fileset utils_1 {{O:/ES31_S23/Final_Project/Final_Project/Final Project.srcs/utils_1/imports/synth_1/morse_top.dcp}}
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 14
+[Tue Jun  2 21:11:56 2026] Launched synth_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/synth_1/runme.log
+[Tue Jun  2 21:11:56 2026] Launched impl_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/runme.log
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/morse_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+reset_run synth_1
+INFO: [Project 1-1160] Copying file O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/synth_1/morse_top.dcp to O:/ES31_S23/Final_Project/Final_Project/Final Project.srcs/utils_1/imports/synth_1 and adding it to utils fileset
+launch_runs impl_1 -to_step write_bitstream -jobs 14
+[Tue Jun  2 21:29:45 2026] Launched synth_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/synth_1/runme.log
+[Tue Jun  2 21:29:45 2026] Launched impl_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/runme.log
+export_ip_user_files -of_objects  [get_files {{O:/ES31_S23/Final_Project/Final_Project/Final Project.srcs/utils_1/imports/synth_1/morse_top.dcp}}] -no_script -reset -force -quiet
+remove_files  -fileset utils_1 {{O:/ES31_S23/Final_Project/Final_Project/Final Project.srcs/utils_1/imports/synth_1/morse_top.dcp}}
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 14
+[Tue Jun  2 21:30:12 2026] Launched synth_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/synth_1/runme.log
+[Tue Jun  2 21:30:12 2026] Launched impl_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/runme.log
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 14
+[Tue Jun  2 21:31:16 2026] Launched synth_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/synth_1/runme.log
+[Tue Jun  2 21:31:16 2026] Launched impl_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/runme.log
+reset_run synth_1
+INFO: [Project 1-1160] Copying file O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/synth_1/morse_top.dcp to O:/ES31_S23/Final_Project/Final_Project/Final Project.srcs/utils_1/imports/synth_1 and adding it to utils fileset
+launch_runs impl_1 -to_step write_bitstream -jobs 14
+[Tue Jun  2 21:33:35 2026] Launched synth_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/synth_1/runme.log
+[Tue Jun  2 21:33:35 2026] Launched impl_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/runme.log
+export_ip_user_files -of_objects  [get_files {{O:/ES31_S23/Final_Project/Final_Project/Final Project.srcs/utils_1/imports/synth_1/morse_top.dcp}}] -no_script -reset -force -quiet
+remove_files  -fileset utils_1 {{O:/ES31_S23/Final_Project/Final_Project/Final Project.srcs/utils_1/imports/synth_1/morse_top.dcp}}
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 14
+[Tue Jun  2 21:34:07 2026] Launched synth_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/synth_1/runme.log
+[Tue Jun  2 21:34:07 2026] Launched impl_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/runme.log
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/morse_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+reset_run synth_1
+INFO: [Project 1-1160] Copying file O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/synth_1/morse_top.dcp to O:/ES31_S23/Final_Project/Final_Project/Final Project.srcs/utils_1/imports/synth_1 and adding it to utils fileset
+launch_runs impl_1 -to_step write_bitstream -jobs 14
+[Tue Jun  2 21:47:25 2026] Launched synth_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/synth_1/runme.log
+[Tue Jun  2 21:47:25 2026] Launched impl_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/runme.log
+export_ip_user_files -of_objects  [get_files {{O:/ES31_S23/Final_Project/Final_Project/Final Project.srcs/utils_1/imports/synth_1/morse_top.dcp}}] -no_script -reset -force -quiet
+remove_files  -fileset utils_1 {{O:/ES31_S23/Final_Project/Final_Project/Final Project.srcs/utils_1/imports/synth_1/morse_top.dcp}}
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 14
+[Tue Jun  2 21:50:20 2026] Launched synth_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/synth_1/runme.log
+[Tue Jun  2 21:50:20 2026] Launched impl_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/runme.log
+file mkdir O:/ES31_S23/Final_Project/Final_Project/Final Project.srcs/sources_1/new
+file mkdir O:/ES31_S23/Final_Project/Final_Project/Final Project.srcs/sources_1/new
+file mkdir O:/ES31_S23/Final_Project/Final_Project/Final Project.srcs/sources_1/new
+file mkdir O:/ES31_S23/Final_Project/Final_Project/Final Project.srcs/sources_1/new
+file mkdir O:/ES31_S23/Final_Project/Final_Project/Final Project.srcs/sources_1/new
+file mkdir O:/ES31_S23/Final_Project/Final_Project/Final Project.srcs/sources_1/new
+file mkdir {O:/ES31_S23/Final_Project/Final_Project/Final Project.srcs/sources_1/new}
+close [ open {O:/ES31_S23/Final_Project/Final_Project/Final Project.srcs/sources_1/new/vga_display.vhd} w ]
+add_files {{O:/ES31_S23/Final_Project/Final_Project/Final Project.srcs/sources_1/new/vga_display.vhd}}
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+reset_run synth_1
+INFO: [Project 1-1160] Copying file O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/synth_1/morse_top.dcp to O:/ES31_S23/Final_Project/Final_Project/Final Project.srcs/utils_1/imports/synth_1 and adding it to utils fileset
+launch_runs impl_1 -to_step write_bitstream -jobs 14
+[Tue Jun  2 22:29:24 2026] Launched synth_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/synth_1/runme.log
+[Tue Jun  2 22:29:24 2026] Launched impl_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/runme.log
+export_ip_user_files -of_objects  [get_files {{O:/ES31_S23/Final_Project/Final_Project/Final Project.srcs/utils_1/imports/synth_1/morse_top.dcp}}] -no_script -reset -force -quiet
+remove_files  -fileset utils_1 {{O:/ES31_S23/Final_Project/Final_Project/Final Project.srcs/utils_1/imports/synth_1/morse_top.dcp}}
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 14
+[Tue Jun  2 22:30:00 2026] Launched synth_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/synth_1/runme.log
+[Tue Jun  2 22:30:00 2026] Launched impl_1...
+Run output will be captured here: O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/runme.log
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {O:/ES31_S23/Final_Project/Final_Project/Final Project.runs/impl_1/morse_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+exit
+INFO: [Common 17-206] Exiting Vivado at Tue Jun  2 22:51:46 2026...
